@@ -865,6 +865,12 @@ code, pre { font-family: var(--font-mono); }
   font-size: 0.9rem;
 }
 
+.edu-entry + .edu-entry {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
 .edu-metrics {
   display: flex;
   flex-wrap: wrap;
